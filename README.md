@@ -2,7 +2,7 @@
 
 **Discrete LQ control · Integral action · Kalman estimation · Nonlinear simulation**
 
-A reproducible Python implementation of assignment 1 from the optimization course. A propeller driven pendulum starts at rest and tracks an equilibrium angle using an integral LQ controller. A Kalman filter estimates the state from noisy angle measurements, while a nonlinear plant includes process noise, input saturation and a 5% actuator loss.
+Python implementation from the optimization course. A propeller driven pendulum starts at rest and tracks an equilibrium angle using an integral LQ controller. A Kalman filter estimates the state from noisy angle measurements, while a nonlinear plant includes process noise, input saturation and a 5% actuator loss.
 
 ![Animated pendulum with synchronized state and control plots](docs/pendulum.gif)
 
